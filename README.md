@@ -1,6 +1,6 @@
 # k-editor-minimap
 
-K1267 · 代码缩略图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1267 · 代码缩略图 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 代码缩略图采样与滑块比例计算器，按文档总行、可视行数与缩略图槽位高度映射滚动窗口坐标。
 
@@ -11,7 +11,7 @@ K1267 · 代码缩略图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import editor_minimap;`：
 
 ```sh
-k add kense-labs/k-editor-minimap --version "^0.1.0"
+k add kense-labs/k-editor-minimap --version "^0.1.1"
 k lock
 k audit
 ```
