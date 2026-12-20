@@ -11,5 +11,8 @@ fn main() {
 
     let small = editor_minimap::sample_lines(10, 50, 0, 20);
     assert(small.ok && small.slider_h == 20 && small.slider_y == 0 && small.stride == 1);
+    assert(editor_minimap::minimap_diagnostic(0) == "ok");
+    assert(editor_minimap::minimap_diagnostic(1) == "invalid_minimap_metrics");
+    assert(editor_minimap::minimap_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
