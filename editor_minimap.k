@@ -11,13 +11,13 @@ struct MinimapView {
     stride:   i64  = 1,
 }
 
-fn minimap_diagnostic(rc: i64) -> const u8[:] {
+inline fn minimap_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_minimap_metrics"; }
     return "unknown_error";
 }
 
-fn sample_lines(total_lines: i64, view_lines: i64, top_line: i64, map_h: i64) -> MinimapView {
+inline fn sample_lines(total_lines: i64, view_lines: i64, top_line: i64, map_h: i64) -> MinimapView {
     if total_lines <= 0 || view_lines <= 0 || map_h <= 0 || top_line < 0 || top_line >= total_lines {
         return MinimapView { ok: false, rc: 1, .. };
     }
